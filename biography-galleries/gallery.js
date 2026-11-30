@@ -4,7 +4,7 @@ const audience = config.audience;
 const root = "../../../biography-packages/examples/";
 const packages = [
   {slug:"life-impact",en:"Life Impact",he:"סיפור חיים בתמצית",pages:["page-01.jpg","page-02.jpg"]},
-  {slug:"family-story",en:"Family Story",he:"סיפור משפחתי",pages:["page-01.jpg","page-02.jpg","page-03.jpg","page-04.jpg"]},
+  {slug:"family-story",en:"Family Story",he:"סיפור משפחתי",pages:["full-page-01.png","full-page-02.png","full-page-03.png","full-page-04.png"]},
   {slug:"life-remembered",en:"Life Remembered",he:"חיים שראוי לזכור",pages:Array.from({length:12},(_,i)=>`page-${String(i+1).padStart(2,"0")}.jpg`)},
   {slug:"legacy-book",en:"Legacy Book",he:"ספר מורשת",pages:Array.from({length:24},(_,i)=>`page-${String(i+1).padStart(2,"0")}.jpg`)}
 ];
