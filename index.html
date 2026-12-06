@@ -54,58 +54,69 @@ a:focus-visible{outline:3px solid #b36b00;outline-offset:3px}
 .more{display:flex;justify-content:center;gap:.25rem .83rem;flex-wrap:wrap;padding:.35rem .8rem .5rem;color:#233f54;font-size:.79rem}
 .more a{padding:.24rem 0;text-underline-offset:.16em}
 @media(max-width:480px){.offer-band{grid-template-columns:minmax(0,1fr)}.share-qr{justify-self:center}.hero-links{display:none}.more{gap:.12rem .6rem}}
+.masthead{position:relative;isolation:isolate;overflow:hidden;margin:.6rem .65rem 0;border:2px solid #f8e4ab;outline:2px solid #142339;border-radius:1.1rem;padding:clamp(.75rem,2vw,1.35rem) .8rem 1rem;background:radial-gradient(ellipse at center,#1a354b,#101e31 78%);font-style:italic}
+.masthead-art{position:absolute;z-index:-1;inset:0;width:100%;height:100%;pointer-events:none}
+.masthead h1{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-style:italic;letter-spacing:-.055em;font-size:clamp(2.2rem,9.6vw,6.45rem);font-weight:950;line-height:.93;text-shadow:2px 3px #101923;transform:skew(-3deg)}
+.masthead h1 span{font-size:clamp(1.05rem,4.8vw,3.15rem);font-weight:880;letter-spacing:-.022em}
+.masthead p{display:inline-block;position:relative;isolation:isolate;padding:.28rem .75rem .34rem;margin:.42rem 0 0;font-size:clamp(.82rem,3.5vw,1.88rem);font-weight:840;line-height:1.09}
+.masthead p::before{content:"";position:absolute;inset:0 -.48rem;z-index:-1;background:linear-gradient(100deg,#a75d1f,#7a381f 70%,#6e3923);clip-path:polygon(2% 10%,97% 0,94% 13%,100% 18%,96% 24%,99% 36%,96% 48%,100% 56%,95% 67%,100% 76%,93% 91%,2% 100%,5% 82%,0 77%,3% 63%,0 58%,3% 45%,0 37%,3% 25%,0 20%);transform:rotate(-1deg)}
+.profile-hero{display:grid;grid-template-columns:minmax(140px,.72fr) minmax(0,1.28fr);align-items:center;gap:clamp(1rem,4vw,3.3rem);padding:clamp(.7rem,3.1vw,2.5rem);background:#f8f4e8}
+.approved-portrait{width:100%;height:auto;max-height:365px;object-fit:contain;display:block;justify-self:center;filter:drop-shadow(0 4px 4px #060d2038)}
+.profile-kicker{font-size:clamp(.62rem,1.7vw,1.01rem);font-weight:770;letter-spacing:.04em;text-transform:uppercase;color:#6b3a22;margin:0 0 .35rem}
+.profile-copy h2{font-size:clamp(1.18rem,4.2vw,3.25rem);font-style:italic;font-weight:860;letter-spacing:-.04em;line-height:.98;margin:0}
+.profile-copy p:not(.profile-kicker){font-size:clamp(.7rem,1.85vw,1rem);margin:.58rem 0 .65rem}
+.profile-copy nav{display:flex;flex-wrap:wrap;gap:.23rem .8rem}
+.profile-copy nav a{font-size:clamp(.68rem,1.8vw,.96rem);font-weight:730;padding:.22rem 0;text-underline-offset:.18em}
+.panel-art{height:auto;aspect-ratio:154/75;background:linear-gradient(145deg,#fff3dc 0%,#e4d8bc 78%);stroke:var(--panel);stroke-width:3;fill:none}
+.panel span{min-height:2.25rem}
+.offer-band{background:#142339;gap:clamp(.7rem,2.5vw,1.7rem)}
+.offerings{position:relative;margin:.85rem 0 .15rem;background:#fff7dd;border:2px solid #20334e;outline:2px solid #e4c594;border-radius:1.3rem;padding:1.55rem clamp(.45rem,2.3vw,1.35rem) .7rem}
+.offer-band h2{position:absolute;transform:translate(-50%,-50%);left:50%;top:0;white-space:nowrap;background:#16283f;color:#fff5d9;border:2px solid #e4c594;border-radius:999px;padding:.26em .62em;margin:0;font-size:clamp(.99rem,3.5vw,2.2rem);font-weight:930;font-style:italic;line-height:1;text-transform:uppercase}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr}
+.offer-grid ul{display:block;padding:0 .4rem 0 0}
+.offer-grid ul+ul{border-left:1px solid #a89062;padding:0 0 0 .5rem}
+.offer-grid li a{position:relative;padding:.22rem .05rem .22rem 1.1rem;font-weight:730;text-decoration-thickness:1px}
+.offer-grid li a::before{content:"✔";position:absolute;left:0;top:.23rem;color:#224554;font-size:.96em;font-weight:890}
+.offer-extras{display:flex;flex-wrap:wrap;gap:.32rem .68rem;justify-content:center;border-top:1px solid #c5b083;margin:.6rem 0 0;padding:.4rem .2rem 0;font-size:.78rem;font-weight:690;text-underline-offset:.14em}
+.share-qr{color:#fff7de}
+.share-qr img{border-radius:.3rem}
+@media(max-width:480px){.masthead h1{font-size:clamp(1.9rem,9.1vw,2.75rem)}.profile-hero{grid-template-columns:minmax(84px,.7fr) minmax(0,1.3fr);gap:.64rem}.panel span{font-size:.71rem;padding-inline:.25rem}.offer-band{grid-template-columns:minmax(0,1fr)}.offerings{padding-inline:.35rem}.offer-grid li a{font-size:.76rem}.offer-grid ul+ul{padding-left:.38rem}.share-qr{margin:.3rem 0 0}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#categories">Skip to portfolios</a>
 <div class="sheet" id="top">
-<header class="masthead"><h1><span>Andrew Abeles</span>Handy Andy</h1><p>The Multimodal Creative</p></header>
+<header class="masthead"><svg class="masthead-art" viewBox="0 0 1000 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".66" fill="#ffe2a5" opacity=".4"/></pattern><linearGradient id="edge-art" x2="1" y2="0"><stop stop-color="#d7a553"/><stop offset=".25" stop-color="#d7a553" stop-opacity="0"/><stop offset=".75" stop-color="#d7a553" stop-opacity="0"/><stop offset="1" stop-color="#d7a553"/></linearGradient></defs><path fill="url(#stipple)" d="M0 0h1000v270H0z"/><g fill="none" stroke="url(#edge-art)" stroke-width="3" opacity=".8"><path d="M0 81h232M0 163h205M0 245h216M4 19h28v62H4zm34 7h13v55H38zm19-15h32v70H57zm40 12h18v58H97zM12 97h19v66H12zm28-2h25v68H40zm34 17h23v51H74zm30-19h16v70h-16zM9 177h25v68H9zm32 13h15v55H41zm22-18h28v73H63zm35 13h33v60H98zM995 39l-124 112 2 29 26-3L999 79M878 166l106-100m-113 85 22 21m-20 8-49 24m22-2 126 1m-107 13 107 1m-139 14 143 1"/></g></svg><h1><span>Andrew Abeles</span>Handy Andy</h1><p>The Multimodal Creative</p></header>
 <main>
-<figure class="hero" id="handy-andy">
-<img src="assets/site/handy-andy-poster.jpg" width="1000" height="667" alt="Andrew Abeles in his creative studio, both hands outstretched, surrounded by the work he creates." fetchpriority="high"/>
-<nav aria-label="Offerings in the studio artwork" class="hero-links">
-<a aria-label="Copywriting &amp; Marketing" title="Copywriting &amp; Marketing" href="projects.html#project-advertising-marketing" style="--x:34.20%;--y:49.25%;--w:8.40%;--h:10.39%"></a>
-<a aria-label="Narration &amp; Audio" title="Narration &amp; Audio" href="projects.html#project-podcast-house" style="--x:59.30%;--y:50.59%;--w:8.20%;--h:8.54%"></a>
-<a aria-label="Fundraising &amp; Donor Appeals" title="Fundraising &amp; Donor Appeals" href="fundraising-portfolio.html" style="--x:37.40%;--y:65.16%;--w:12.30%;--h:11.22%"></a>
-<a aria-label="Biography &amp; Legacy Storytelling" title="Biography &amp; Legacy Storytelling" href="biography.html" style="--x:50.70%;--y:63.99%;--w:13.10%;--h:12.73%"></a>
-<a aria-label="Graphic Design" title="Graphic Design" href="projects.html#project-andrew-creative-director" style="--x:23.60%;--y:81.57%;--w:9.60%;--h:18.09%"></a>
-<a aria-label="Comics &amp; Illustration" title="Comics &amp; Illustration" href="project_pages/comics-graphic-novels.html" style="--x:33.30%;--y:80.23%;--w:12.00%;--h:19.43%"></a>
-<a aria-label="Video Production &amp; Editing" title="Video Production &amp; Editing" href="projects.html#project-andrew-creative-director" style="--x:45.60%;--y:80.74%;--w:11.40%;--h:18.93%"></a>
-<a aria-label="AI Creative &amp; Animation" title="AI Creative &amp; Animation" href="projects.html#project-andrew-creative-director" style="--x:57.40%;--y:81.24%;--w:9.60%;--h:18.43%"></a>
-<a aria-label="Websites &amp; Digital Publishing" title="Websites &amp; Digital Publishing" href="gallery/services/" style="--x:67.50%;--y:81.57%;--w:9.40%;--h:18.09%"></a>
-<a aria-label="Projects" title="Projects" href="projects.html" style="--x:78.10%;--y:0.50%;--w:17.70%;--h:34.84%"></a>
-<a aria-label="From Idea to Final Delivery" title="From Idea to Final Delivery" href="project_pages/imagineer.html" style="--x:2.00%;--y:19.43%;--w:11.70%;--h:34.00%"></a>
-<a aria-label="Common Deliverables" title="Common Deliverables" href="#offerings" style="--x:84.70%;--y:36.68%;--w:15.00%;--h:42.55%"></a>
-<a aria-label="A–Z Creative Solutions" title="A–Z Creative Solutions" href="#offerings" style="--x:77.10%;--y:80.74%;--w:7.30%;--h:14.57%"></a>
-</nav>
-</figure>
+<section class="profile-hero" id="handy-andy" aria-label="Meet Andrew Abeles">
+<img class="approved-portrait" src="assets/site/andrew-approved-20261201.webp" width="1199" height="1312" alt="Andrew Abeles" fetchpriority="high"/>
+<div class="profile-copy"><p class="profile-kicker">Writer · Illustrator · Creative Director</p>
+<h2>From imagination<br>to execution.</h2>
+<p>Words and images that make an impact.</p>
+<nav aria-label="Explore the portfolio"><a href="#categories">Browse the work</a><a href="#offerings">See what I deliver</a></nav></div>
+</section>
 <nav class="panels" id="categories" aria-label="Portfolio categories">
-<a class="panel" href="projects.html?group=project-alien+project-underworld-bags+project-andrew-abeles-the-imagineer+project-alien-abduction&amp;label=Advertising+projects" style="--panel:#1d4e91"><svg class="panel-art" viewBox="32 600 400 154" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Advertising<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="project_pages/educational-comics.html" style="--panel:#1c6642"><svg class="panel-art" viewBox="447 600 390 154" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Educational<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="fundraising-portfolio.html" style="--panel:#a02539"><svg class="panel-art" viewBox="849 600 398 154" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Fundraising<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="project_pages/comics-graphic-novels.html" style="--panel:#966117"><svg class="panel-art" viewBox="33 826 398 159" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Comics<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="biography.html" style="--panel:#613c78"><svg class="panel-art" viewBox="447 826 389 159" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Biography &amp; Legacy<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="lone-warrior/" style="--panel:#334e60"><img class="panel-art" src="assets/sections/antisemitism-artwork.png" alt="" loading="lazy"/><span>Antisemitism<b aria-hidden="true">›</b></span></a>
+<a class="panel" href="projects.html?group=project-alien+project-underworld-bags+project-andrew-abeles-the-imagineer+project-alien-abduction&amp;label=Advertising+projects" style="--panel:#1d4e91"><svg class="panel-art" viewBox="0 0 154 92" aria-hidden="true"><path d="M10 13h134v66H10z" stroke-dasharray="1 6" opacity=".19"/><path d="M0 66h154M0 70h154" opacity=".12"/><g stroke-linejoin="round" stroke-linecap="round"><path d="m43 40 48-19v42L43 51zM91 28l12-5v36l-12-5M44 42H27v10h17m3 0 8 17h11l-7-12M108 33l12-6m-12 13h15m-15 8 13 5"/></g></svg><span>Advertising<b aria-hidden="true">›</b></span></a>
+<a class="panel" href="project_pages/educational-comics.html" style="--panel:#1c6642"><svg class="panel-art" viewBox="0 0 154 92" aria-hidden="true"><path d="M10 13h134v66H10z" stroke-dasharray="1 6" opacity=".19"/><path d="M0 66h154M0 70h154" opacity=".12"/><g stroke-linejoin="round" stroke-linecap="round"><path d="M29 58c19-7 34-5 48 4 14-9 29-11 48-4V27c-18-5-33-4-48 6-15-10-30-11-48-6zM77 33v29m-40-27c11-2 22 0 30 5m-30 3c11-2 22 0 30 5m21-8c9-5 19-7 29-5m-29 13c9-5 19-7 29-5"/></g></svg><span>Educational<b aria-hidden="true">›</b></span></a>
+<a class="panel" href="fundraising-portfolio.html" style="--panel:#a02539"><svg class="panel-art" viewBox="0 0 154 92" aria-hidden="true"><path d="M10 13h134v66H10z" stroke-dasharray="1 6" opacity=".19"/><path d="M0 66h154M0 70h154" opacity=".12"/><g stroke-linejoin="round" stroke-linecap="round"><path d="M77 57c-8-5-24-16-24-26 0-10 13-15 24-4 11-11 24-6 24 4 0 10-16 21-24 26zM21 58l16-9 16 3 13 9h21c5 0 8 5 4 8H60M22 60l22 12 25 9 20-3 27-13c6-4 3-10-3-9l-20 8"/></g></svg><span>Fundraising<b aria-hidden="true">›</b></span></a>
+<a class="panel" href="project_pages/comics-graphic-novels.html" style="--panel:#966117"><svg class="panel-art" viewBox="0 0 154 92" aria-hidden="true"><path d="M10 13h134v66H10z" stroke-dasharray="1 6" opacity=".19"/><path d="M0 66h154M0 70h154" opacity=".12"/><g stroke-linejoin="round" stroke-linecap="round"><path d="M26 21h105v47H93L75 79V68H26zM35 29h43v28H35zm50 0h37v28H85zM43 48l9-12 5 7 11-5m24 0h22m-22 9h17"/></g></svg><span>Comics<b aria-hidden="true">›</b></span></a>
+<a class="panel" href="biography.html" style="--panel:#613c78"><svg class="panel-art" viewBox="0 0 154 92" aria-hidden="true"><path d="M10 13h134v66H10z" stroke-dasharray="1 6" opacity=".19"/><path d="M0 66h154M0 70h154" opacity=".12"/><g stroke-linejoin="round" stroke-linecap="round"><path d="M27 22h100v54H27zm50 0v54M36 32h33v34H36zM43 49l7-8 5 6 6-4m24-9h29m-29 10h29m-29 10h25m-25 10h19"/></g></svg><span>Biography &amp; Legacy<b aria-hidden="true">›</b></span></a>
+<a class="panel" href="lone-warrior/" style="--panel:#334e60"><svg class="panel-art" viewBox="0 0 154 92" aria-hidden="true"><path d="M10 13h134v66H10z" stroke-dasharray="1 6" opacity=".19"/><path d="M0 66h154M0 70h154" opacity=".12"/><g stroke-linejoin="round" stroke-linecap="round"><path d="M43 24h68v47H43zM52 30h50v34H52zM77 33l12 22H65zm0 26L65 37h24zM35 62V16h66M42 77h76V25"/></g></svg><span>Antisemitism<b aria-hidden="true">›</b></span></a>
 </nav>
 <div class="offer-band">
-<section class="offerings" id="offerings" aria-labelledby="offering-title"><h2 id="offering-title">I deliver A–Z</h2>
-<ul>
-<li><a href="projects.html#project-advertising-marketing">Persuasive Copy &amp; Campaigns</a></li>
+<section class="offerings" id="offerings" aria-labelledby="offering-title"><h2 id="offering-title">I deliver A–Z:</h2>
+<div class="offer-grid"><ul><li><a href="projects.html#project-advertising-marketing">Persuasive Copy &amp; Campaigns</a></li>
 <li><a href="fundraising-portfolio.html">Fundraising Communications</a></li>
 <li><a href="biography.html">Biographies, Memoirs &amp; Legacy</a></li>
 <li><a href="project_pages/comics-graphic-novels.html">Comics &amp; Illustrated Stories</a></li>
 <li><a href="projects.html#project-andrew-creative-director">Graphic Design &amp; Visuals</a></li>
-<li><a href="projects.html#project-andrew-creative-director">Video Production &amp; Editing</a></li>
-<li><a href="projects.html#project-andrew-creative-director">AI Animation &amp; Spokespersons</a></li>
+<li><a href="projects.html#project-andrew-creative-director">Video Production &amp; Editing</a></li></ul><ul><li><a href="projects.html#project-andrew-creative-director">AI Animation &amp; Spokespersons</a></li>
 <li><a href="gallery/services/">Websites &amp; Landing Pages</a></li>
 <li><a href="projects.html#project-advertising-marketing">Articles, Blogs &amp; Newsletters</a></li>
 <li><a href="projects.html#project-advertising-marketing">Speeches &amp; Presentations</a></li>
 <li><a href="gallery/services/">Multimedia Content Packages</a></li>
-<li><a href="project_pages/imagineer.html">Full End-to-End Production</a></li>
-<li><a href="projects.html#project-podcast-house">Narration &amp; Audio</a></li>
-<li><a href="fundraising/">Fundraising Packages</a></li>
-</ul>
-</section>
+<li><a href="project_pages/imagineer.html">Full End-to-End Production</a></li></ul></div>
+<nav class="offer-extras" aria-label="Additional offerings"><a href="projects.html#project-podcast-house">Narration &amp; Audio</a><a href="fundraising/">Fundraising Packages</a></nav></section>
 <figure class="share-qr"><a href="https://nabeles666-ui.github.io/andrew-abeles-portfolio/"><img src="assets/site/handy-andy-qr.svg" alt="" width="156" height="156"/><span>Scan to open Handy Andy</span></a></figure>
 </div>
 <nav class="galleries" aria-label="Life-story galleries">
