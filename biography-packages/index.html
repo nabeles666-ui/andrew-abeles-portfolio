@@ -1,1 +1,86 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=examples/index.html"><title>Biography Packages</title></head><body><a href="examples/index.html">All four biography packages</a></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Illustrated Lives &amp; Legacies | Andrew Abeles</title>
+<meta name="description" content="Four illustrated biography offers, from a single-page tribute to a complete legacy book. See the formats and read complete examples.">
+<style>
+:root{color-scheme:light;--navy:#11263e;--gold:#ffd15a;--paper:#fff3d8;--line:#86591e;--ink:#172638}
+*{box-sizing:border-box}
+body{margin:0;background:#eae2d3;color:var(--ink);font:16px/1.4 system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid #126bb0;outline-offset:4px}
+nav{background:var(--navy);color:white;padding:.65rem max(1rem,calc((100% - 1410px)/2));display:flex;gap:.6rem 1.3rem;flex-wrap:wrap;font-size:.88rem}
+main{max-width:1440px;margin:auto;padding:16px;display:grid;grid-template-columns:1fr 1.1fr;gap:14px;align-items:start}
+.overview,.offer{min-width:0;border:2px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);box-shadow:0 3px 7px #3d291b2c}
+.mast,.title,.strip{background:var(--navy);color:white}
+.mast{text-align:center;padding:14px 10px 16px}
+.byline{margin:0;color:white;font:italic 700 clamp(23px,3vw,44px)/1 Georgia,serif}
+h1{color:var(--gold);margin:.28rem 0;font:italic 900 clamp(27px,3.45vw,55px)/.98 Georgia,serif;text-transform:uppercase;text-shadow:2px 2px #020810}
+.tagline{margin:.5rem 0 0;font-weight:650}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:10px;align-items:center;padding:16px;background:linear-gradient(125deg,#e5b16e,#fff5d8 58%,#deaa58)}
+.hero p{background:#fffdf8;color:#12283d;border:2px solid #12283d;border-radius:22px;padding:.6rem .78rem;font-size:clamp(.85rem,1.2vw,1.15rem);font-weight:650;margin:.15rem 0 .55rem}
+.hero figure{margin:0;justify-self:center;width:min(100%,225px)}
+.hero img{display:block;width:100%;height:auto;max-height:250px;object-fit:contain;background:var(--navy);border:3px solid white;border-radius:11px}
+.hero figcaption{text-align:center;font-size:.72rem;font-weight:700;margin-top:4px}
+.jump{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:7px}
+.jump a{background:linear-gradient(#ffcb6c,#fff3ce);border:1px solid var(--line);border-radius:9px;min-width:0;overflow:hidden;display:flex;flex-direction:column;align-items:stretch;text-align:center;text-decoration:none}
+.jump strong,.title h2{font-style:italic;text-transform:uppercase}
+.jump strong{font-size:clamp(.73rem,1.1vw,1.02rem);line-height:1.05;padding:6px;min-height:2.75rem;display:grid;place-items:center}
+.jump img{width:100%;height:clamp(77px,9vw,130px);object-fit:cover;object-position:top;display:block}
+.jump span{margin:auto 4px 5px;padding:.28rem .08rem;color:white;background:#983328;border-radius:6px;font-size:.72rem;font-weight:750}
+.strip{margin:0;text-align:center;padding:.43rem .35rem;font-weight:800;font-size:.82rem;letter-spacing:.02em;text-transform:uppercase}
+.process{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:0;padding:7px;gap:5px;counter-reset:steps}
+.process li{counter-increment:steps;padding:6px;background:#ffe9b5;border:1px solid #ae793a;border-radius:7px;font-size:.73rem}
+.process strong{display:block}
+.process strong::before{content:counter(steps);display:inline-grid;place-items:center;background:#983328;color:white;border-radius:50%;width:1rem;height:1rem;margin-right:.22rem}
+.cta{background:var(--navy);color:white;padding:.65rem 10px;display:flex;gap:.4rem 1rem;align-items:center;justify-content:center;flex-wrap:wrap;font-size:.82rem;font-weight:650}
+.cta a:first-child{background:var(--gold);border-radius:6px;color:#182335;text-decoration:none;padding:.35rem .65rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.offer{scroll-margin-top:12px;display:flex;flex-direction:column}
+.offer:target{box-shadow:0 0 0 3px #126bb0}
+.title{padding:.48rem .6rem;background:linear-gradient(125deg,#10243b,#1b3b55)}
+.title h2{font:italic 900 clamp(17px,1.8vw,26px)/1.05 Georgia,serif;color:var(--gold);margin:0}
+.title p{margin:.27rem 0 0;font-size:.73rem;font-weight:650}
+.offerbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:.5rem;padding:8px;align-items:start;flex:1}
+.art{display:block;background:white;border:1px solid var(--line);border-radius:7px;overflow:hidden;text-decoration:none}
+.art img{width:100%;height:auto;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block}
+.art span{display:block;background:#8c3028;color:white;font-size:.7rem;font-weight:700;text-align:center;padding:.33rem .18rem}
+.included h3{background:#1b4967;color:white;font-size:.69rem;text-align:center;margin:0;padding:.25rem .12rem;border-radius:4px;text-transform:uppercase}
+.included ul{list-style:none;margin:.28rem 0;padding:0;font-size:clamp(.67rem,.85vw,.81rem);line-height:1.33}
+.included li{position:relative;padding-left:.88rem;margin:.3rem 0}
+.included li::before{content:'✓';position:absolute;left:0;color:#155e30;font-weight:850}
+.included details{font-size:.72rem;margin:.4rem 0}.included summary{cursor:pointer;font-weight:750;color:#7e291f}.included details p{margin:.22rem 0}.steps{margin:0;background:#f7d998;border-top:1px solid #a7773f;padding:.42rem .55rem;font-size:.7rem}
+.steps strong{font-size:.69rem;text-transform:uppercase}
+.all{text-align:center;padding:0 1rem 1.1rem;margin:0;font-size:.88rem}
+@media(max-width:1080px){main{grid-template-columns:1fr;max-width:790px}.jump img{height:145px}.process{grid-template-columns:repeat(6,1fr)}.hero img{max-height:220px}.included ul{font-size:.85rem}}
+@media(max-width:580px){main{padding:8px}.cards{grid-template-columns:1fr}.jump{grid-template-columns:repeat(2,minmax(0,1fr))}.jump img{height:110px}.hero{padding:9px}.process{grid-template-columns:repeat(3,1fr)}.title h2{font-size:24px}.offerbody{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav aria-label="Portfolio navigation"><a href="../index.html">Handy Andy</a><a href="../biography.html">Biography &amp; Legacy portfolio</a><a href="examples/">Complete examples</a></nav>
+<main>
+<section class="overview" aria-labelledby="offers-title">
+<header class="mast"><p class="byline">Andrew Abeles</p><h1 id="offers-title">Illustrated Lives &amp; Legacies</h1><p class="tagline">Powerful graphic biographies of people worth remembering.</p></header>
+<div class="hero"><div><p>“Our father left us more than an inheritance. He left us a legacy. How do I make sure he isn’t forgotten?”</p><p>“Here are four ways to tell his story, from a single illustrated page to a complete legacy book.”</p></div><figure><img src="../assets/site/andrew-approved-20261201.webp" width="800" height="875" alt="Andrew Abeles"><figcaption>Andrew Abeles, biographer</figcaption></figure></div>
+<div class="jump" aria-label="Go to an offer">
+<a href="#life-in-one-page"><strong>A Life in One Page</strong><img src="examples/life-impact/page-01.jpg" alt="" loading="lazy"><span>See details ↓</span></a>
+<a href="#family-story"><strong>A Family Story</strong><img src="examples/family-story/full-page-01.png" alt="" loading="lazy"><span>See details ↓</span></a>
+<a href="#life-remembered"><strong>A Life Remembered</strong><img src="examples/life-remembered/page-01-approved.jpg" alt="" loading="lazy"><span>See details ↓</span></a>
+<a href="#legacy-book"><strong>The Legacy Book</strong><img src="examples/legacy-book/approved-opening-sheet.jpg" alt="" loading="lazy"><span>See details ↓</span></a>
+</div>
+<h2 class="strip">The process: from your story to a finished biography</h2>
+<ol class="process"><li><strong>Discovery</strong>Talk about the person, the story and your goals.</li><li><strong>Research</strong>Gather photos, interviews and background.</li><li><strong>Write &amp; plan</strong>Create a script and plan the pages.</li><li><strong>Illustrate</strong>Bring key people and moments to life.</li><li><strong>Review &amp; refine</strong>Review the pages and approve the story.</li><li><strong>Final delivery</strong>Receive the finished pages or book.</li></ol>
+<div class="cta"><a href="mailto:nabeles666@gmail.com?subject=Illustrated%20Biography%20Inquiry">Let’s tell your story</a><a href="https://wa.me/972587992341">WhatsApp Andrew</a></div>
+</section>
+<section class="cards" aria-label="Four illustrated biography offers">
+<article class="offer" id="life-in-one-page" aria-labelledby="life-in-one-page-title"><header class="title"><h2 id="life-in-one-page-title">A Life in One Page</h2><p>A powerful visual tribute in a single page.</p></header><div class="offerbody"><a class="art" href="examples/life-impact/" aria-label="Read a related two-page life tribute"><img src="examples/life-impact/page-01.jpg" alt="" loading="lazy"><span>See a related two-page tribute →</span></a><div class="included"><h3>What you get</h3><ul><li>1 finished illustrated page</li><li>3–6 cinematic panels</li><li>Key events and legacy</li><li>Print-ready PDF</li><li>Printed copy available on request</li></ul><details><summary>What is not included</summary><p>Multi-page story; in-depth historical research; extended character scenes; printed book.</p></details></div></div><p class="steps"><strong>The process (about 1 week):</strong> Discuss the story, review photos, write, illustrate and finalize.</p></article>
+<article class="offer" id="family-story" aria-labelledby="family-story-title"><header class="title"><h2 id="family-story-title">A Family Story</h2><p>A short illustrated memoir about the people and moments that shaped a life.</p></header><div class="offerbody"><a class="art" href="examples/family-story/" aria-label="Read the complete A Family Story example"><img src="examples/family-story/full-page-01.png" alt="" loading="lazy"><span>Read the complete example →</span></a><div class="included"><h3>What you get</h3><ul><li>4–6 illustrated pages</li><li>Key people and turning points</li><li>Research and photo integration</li><li>Print-ready PDF</li><li>Printing available on request</li></ul><details><summary>What is not included</summary><p>Full-length story; extensive historical research; extensive editorial revisions; hardcover book.</p></details></div></div><p class="steps"><strong>The process (about 2–3 weeks):</strong> Interview, gather materials, write, illustrate and review.</p></article>
+<article class="offer" id="life-remembered" aria-labelledby="life-remembered-title"><header class="title"><h2 id="life-remembered-title">A Life Remembered</h2><p>A fuller life story with depth, drama and historical context.</p></header><div class="offerbody"><a class="art" href="examples/life-remembered/" aria-label="Read the complete A Life Remembered example"><img src="examples/life-remembered/page-01-approved.jpg" alt="" loading="lazy"><span>Read the complete example →</span></a><div class="included"><h3>What you get</h3><ul><li>10–15 illustrated pages</li><li>Research and historical context</li><li>Multiple people, places and time periods</li><li>Print-ready PDF and digital edition</li><li>Printed book available on request</li></ul><details><summary>What is not included</summary><p>25+ page expansion; hardcover by arrangement; extensive archival research by arrangement.</p></details></div></div><p class="steps"><strong>The process (about 4–6 weeks):</strong> Interview, verify sources, write the full script, illustrate and refine.</p></article>
+<article class="offer" id="legacy-book" aria-labelledby="legacy-book-title"><header class="title"><h2 id="legacy-book-title">The Legacy Book</h2><p>A complete illustrated biography and a lasting family heirloom.</p></header><div class="offerbody"><a class="art" href="examples/legacy-book/" aria-label="Read the complete The Legacy Book example"><img src="examples/legacy-book/approved-opening-sheet.jpg" alt="" loading="lazy"><span>Read the complete example →</span></a><div class="included"><h3>What you get</h3><ul><li>25–40 illustrated pages</li><li>Complete story and key milestones</li><li>In-depth research and documentation</li><li>Print-ready PDF, digital edition and hardcover book</li></ul><details><summary>What is not included</summary><p>Unlimited revisions; additional language editions and complex archival research by arrangement.</p></details></div></div><p class="steps"><strong>The process (about 6–10 weeks):</strong> Plan, research, write the full script, illustrate and design the book.</p></article>
+</section>
+</main>
+<p class="all"><a href="examples/">Browse all complete biography examples</a> · <a href="../biography.html">Back to the portfolio</a></p>
+</body>
+</html>
