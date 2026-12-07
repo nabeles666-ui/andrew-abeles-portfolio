@@ -1,0 +1,14 @@
+.restore{width:min(1200px,calc(100% - 36px));margin:26px auto;padding:16px;border:1px solid #b4c5c5;background:#fbfaf5;color:#112d42;border-radius:13px;font:16px/1.45 system-ui,sans-serif}
+.restore h2,.restore h1{font:800 clamp(23px,4vw,34px)/1.15 Georgia,serif;color:#112d42;margin:0 0 9px}
+.restore p{margin:0 0 12px}
+.restore-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:15px}
+.restore-item{margin:0;min-width:0;border:1px solid #a3b8be;display:flex;flex-direction:column;border-radius:8px;overflow:hidden;background:white}
+.restore-item .restore-art{display:block;background:#e8ecdf;min-height:160px;text-align:center}
+.restore-item img{display:block;width:100%;height:clamp(214px,34vw,430px);object-fit:contain;color:#162f40}
+.restore-item figcaption{padding:10px 12px 12px;color:#162f40}
+.restore-item strong{display:block;font-size:1rem}.restore-item small{display:block;margin-top:4px}
+.restore a:focus-visible{outline:3px solid #065f70;outline-offset:3px}
+.restore-detail{max-width:960px;margin:25px auto}
+.restore,.restore-item{box-sizing:border-box}
+.restore-item a{text-decoration:underline}
+.restore-item a.restore-art{border:0}
