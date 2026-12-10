@@ -1,129 +1,75 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>Handy Andy | Andrew Abeles, The Multimodal Creative</title>
-<meta content="Andrew Abeles is a direct-response copywriter and creative strategist specializing in fundraising communications, advertising, storytelling, scripts, and AI-assisted visual production." name="description"/>
-<meta content="Andrew Abeles" name="author"/>
-<meta content="index,follow,max-image-preview:large" name="robots"/>
-<link href="https://nabeles666-ui.github.io/andrew-abeles-portfolio/" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="Andrew Abeles (Handy Andy) — Direct Response Copywriter and Creative Strategist" property="og:title"/>
-<meta content="Fundraising communications, advertising, storytelling, scripts, and AI-assisted visual production." property="og:description"/>
-<meta content="https://nabeles666-ui.github.io/andrew-abeles-portfolio/" property="og:url"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Andrew Abeles","alternateName":"Handy Andy","url":"https://nabeles666-ui.github.io/andrew-abeles-portfolio/","email":"mailto:nabeles666@gmail.com","telephone":"+972587992341","jobTitle":"Direct Response Copywriter and Creative Strategist","knowsAbout":["Direct response copywriting","Fundraising communications","Advertising","Speechwriting","Storytelling","Narration","Media production","AI-assisted visual production"]}</script>
-<style>
-*{box-sizing:border-box}
-:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#112542;background:#09182a}
-body{margin:0}
-a{color:inherit}
-a:focus-visible{outline:3px solid #b36b00;outline-offset:3px}
-.skip-link{position:absolute;left:-300vw}.skip-link:focus{left:1rem;top:1rem;z-index:4;background:white;color:#142a45;padding:.5rem}
-.sheet{max-width:1050px;margin:auto;background:#f8f4e8}
-.masthead{padding:.94rem 1rem 1.05rem;text-align:center;background:#101f39;color:white}
-.masthead h1{margin:0;color:#ffdf87;font-size:clamp(2.65rem,8.5vw,5.8rem);font-weight:950;line-height:.93;letter-spacing:-.047em;text-transform:uppercase}
-.masthead h1 span{display:block;margin-bottom:.25rem;color:white;font-size:clamp(1.04rem,3.5vw,2.05rem);font-weight:780;line-height:1.15;letter-spacing:0;text-transform:none}
-.masthead p{margin:.42rem 0 0;color:#f6eee0;font-size:clamp(.95rem,2.6vw,1.36rem);font-style:italic;font-weight:650}
-.hero{position:relative;margin:0;overflow:hidden;aspect-ratio:1000/597;background:#172a45}
-.hero img{display:block;width:100%;height:auto}
-.hero-links{position:absolute;inset:0}
-.hero-links a{display:block;position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);border-radius:.3rem}
-.hero-links a:hover,.hero-links a:focus-visible{outline:3px solid #ffdd81;outline-offset:-3px;background:#fbc6532b}
-.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.25rem,1vw,.65rem);padding:clamp(.32rem,1.1vw,.78rem)}
-.panel{overflow:hidden;display:grid;grid-template-rows:auto 1fr;text-decoration:none;color:white;background:var(--panel);border-radius:.35rem}
-.panel:hover span{text-decoration:underline;text-underline-offset:.16em}
-.panel-art{display:block;width:100%;aspect-ratio:2.55;object-fit:cover;object-position:center 45%;overflow:hidden}
-.panel span{display:flex;align-items:center;justify-content:space-between;gap:.18rem;padding:.48rem clamp(.25rem,1.04vw,.72rem);font-size:clamp(.70rem,1.95vw,1.22rem);font-weight:790;line-height:1.13}
-.panel b{font-size:1.25em;line-height:1;flex:none}
-.offer-band{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,24%);gap:clamp(.65rem,2.8vw,1.9rem);padding:clamp(.75rem,2.6vw,1.75rem);background:#edf1f4}
-.offer-band h2{margin:0 0 .7rem;font-size:clamp(1.34rem,3.5vw,2.3rem);line-height:1.01;color:#132b4a}
-.offerings ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.13rem .83rem;list-style:none;padding:0;margin:0}
-.offerings li a{display:block;padding:.24rem 0;font-size:clamp(.8rem,1.4vw,.97rem);font-weight:620;text-decoration-color:#557088;text-underline-offset:.16em}
-.offerings li a:hover,.galleries a:hover{color:#19649e}
-.share-qr{margin:0;align-self:center;text-align:center}
-.share-qr a{display:inline-grid;gap:.32rem;justify-items:center;width:min(100%,194px);font-size:.79rem;font-weight:740;text-decoration:none}
-.share-qr a:hover span{text-decoration:underline}
-.share-qr img{display:block;width:min(100%,156px);height:auto;aspect-ratio:1;image-rendering:pixelated}
-.galleries{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3rem 1.3rem;padding:.72rem clamp(.75rem,2.6vw,1.75rem);border-top:1px solid #d6dddf;font-size:.88rem}
-.galleries a{display:inline-block;padding:.28rem .2rem;white-space:nowrap;text-underline-offset:.16em}
-.galleries strong{display:inline-block;margin-right:.25rem}
-.foot{display:flex;align-items:center;justify-content:center;gap:.3rem 1.7rem;flex-wrap:wrap;background:#101f39;color:#fff;padding:.65rem .8rem;font-weight:730}
-.foot a{padding:.22rem .25rem;text-underline-offset:.19em;overflow-wrap:anywhere}
-.more{display:flex;justify-content:center;gap:.25rem .83rem;flex-wrap:wrap;padding:.35rem .8rem .5rem;color:#233f54;font-size:.79rem}
-.more a{padding:.24rem 0;text-underline-offset:.16em}
-@media(max-width:480px){.offer-band{grid-template-columns:minmax(0,1fr)}.share-qr{justify-self:center}.more{gap:.12rem .6rem}}
-
-/* Original print masthead, checked offerings box and brush lettering. */
-.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-.locked-mast{padding:0;background:#0a1535}
-.locked-mast h1{margin:0}
-.locked-mast img,.locked-offer-art,.locked-brush img{display:block;width:100%;height:auto}
-.offer-band{background:#0a1734;align-items:center;padding:clamp(.35rem,1.8vw,1.1rem);gap:clamp(.45rem,1.6vw,1rem);grid-template-columns:minmax(0,1fr) minmax(95px,22%)}
-.print-offer{min-width:0}.locked-offer-box{position:relative}
-.locked-offer-links{position:absolute;left:3.6%;right:2%;top:25.2%;height:69%;display:grid;gap:1.7%;grid-template-columns:1fr 1fr}
-.locked-offer-links ul{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(6,minmax(0,1fr));gap:0;margin:0;padding:0}
-.locked-offer-links li{min-height:0}
-.locked-offer-links li a{display:block;height:100%;padding:0;border-radius:.2rem}
-.locked-offer-links a:hover,.locked-offer-links a:focus-visible{outline:2px solid #a81e1e;outline-offset:-2px;background:#ce5e2024}
-.locked-brush img{clip-path:polygon(0 0,100% 0,100% 61%,66% 61%,66% 100%,0 100%)}
-.share-qr{color:#fff}
-.share-qr img{padding:.24rem;background:#fff;border:3px solid #ebc733;border-radius:.55rem}
-.locked-extras{display:flex;justify-content:center;flex-wrap:wrap;gap:.2rem 1.4rem;padding:.25rem .7rem;font-size:.83rem;color:#19365a}
-.locked-extras a{display:block;padding:.22rem}
-@media(max-width:480px){.offer-band{grid-template-columns:minmax(0,1fr)}.share-qr img{width:122px}.locked-extras{gap:.12rem 1rem}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Creative services from Andrew Abeles, including copywriting, fundraising, video narration and illustrated biographies.">
+  <title>Handy Andy | Andrew Abeles</title>
+  <link rel="stylesheet" href="handy-andy/styles.css">
 </head>
 <body>
-<a class="skip-link" href="#categories">Skip to portfolios</a>
-<div class="sheet" id="top">
-<header class="masthead locked-mast"><h1><img src="assets/site/handy-locked-masthead.webp" width="751" height="216" alt="Andrew Abeles, Handy Andy, The Multimodal Creative"></h1></header>
-<main>
-<figure class="hero" id="handy-andy">
-<img src="assets/site/handy-andy-poster.jpg" width="1000" height="667" alt="Andrew Abeles in his creative studio, both hands outstretched, surrounded by the work he creates." fetchpriority="high"/>
-<nav aria-label="Offerings in the studio artwork" class="hero-links">
-<a aria-label="Copywriting &amp; Marketing" title="Copywriting &amp; Marketing" href="service-comics/advertising.html" style="--x:34.20%;--y:49.25%;--w:8.40%;--h:10.39%"></a>
-<a aria-label="Narration &amp; Audio" title="Narration &amp; Audio" href="project_pages/creative-director.html#audio" style="--x:59.30%;--y:50.59%;--w:8.20%;--h:8.54%"></a>
-<a aria-label="Fundraising &amp; Donor Appeals" title="Fundraising &amp; Donor Appeals" href="fundraising/#samples" style="--x:37.40%;--y:65.16%;--w:12.30%;--h:11.22%"></a>
-<a aria-label="Biography &amp; Legacy Storytelling" title="Biography &amp; Legacy Storytelling" href="biography.html" style="--x:50.70%;--y:63.99%;--w:13.10%;--h:12.73%"></a>
-<a aria-label="Graphic Design" title="Graphic Design" href="project_pages/creative-director.html#design" style="--x:23.60%;--y:81.57%;--w:9.60%;--h:18.09%"></a>
-<a aria-label="Comics &amp; Illustration" title="Comics &amp; Illustration" href="project_pages/comics-graphic-novels.html" style="--x:33.30%;--y:80.23%;--w:12.00%;--h:19.43%"></a>
-<a aria-label="Video Production &amp; Editing" title="Video Production &amp; Editing" href="project_pages/creative-director.html#video" style="--x:45.60%;--y:80.74%;--w:11.40%;--h:18.93%"></a>
-<a aria-label="AI Creative &amp; Animation" title="AI Creative &amp; Animation" href="project_pages/creative-director.html#animation" style="--x:57.40%;--y:81.24%;--w:9.60%;--h:18.43%"></a>
-<a aria-label="Websites &amp; Digital Publishing" title="Websites &amp; Digital Publishing" href="project_pages/creative-director.html#web" style="--x:67.50%;--y:81.57%;--w:9.40%;--h:18.09%"></a>
-<a aria-label="Projects" title="Projects" href="projects.html" style="--x:78.10%;--y:0.50%;--w:17.70%;--h:34.84%"></a>
-<a aria-label="From Idea to Final Delivery" title="From Idea to Final Delivery" href="project_pages/creative-director.html#delivery" style="--x:2.00%;--y:19.43%;--w:11.70%;--h:34.00%"></a>
-<a aria-label="Common Deliverables" title="Common Deliverables" href="#offerings" style="--x:84.70%;--y:36.68%;--w:15.00%;--h:42.55%"></a>
-<a aria-label="A–Z Creative Solutions" title="A–Z Creative Solutions" href="#offerings" style="--x:77.10%;--y:80.74%;--w:7.30%;--h:14.57%"></a>
-</nav>
-</figure>
-<nav class="panels" id="categories" aria-label="Portfolio categories">
-<a class="panel" href="service-comics/advertising.html" style="--panel:#1d4e91"><svg class="panel-art" viewBox="32 600 400 154" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Advertising<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="project_pages/educational-comics.html" style="--panel:#1c6642"><svg class="panel-art" viewBox="447 600 390 154" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Educational<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="fundraising/#samples" style="--panel:#a02539"><svg class="panel-art" viewBox="849 600 398 154" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Fundraising<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="project_pages/comics-graphic-novels.html" style="--panel:#966117"><svg class="panel-art" viewBox="33 826 398 159" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Comics<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="biography.html" style="--panel:#613c78"><svg class="panel-art" viewBox="447 826 389 159" aria-hidden="true"><image href="assets/site/locked-opening-handy-andy.jpg" width="1258" height="1900"/></svg><span>Biography &amp; Legacy<b aria-hidden="true">›</b></span></a>
-<a class="panel" href="lone-warrior/" style="--panel:#334e60"><img class="panel-art" src="assets/sections/antisemitism-artwork.png" alt="" loading="lazy"/><span>Antisemitism<b aria-hidden="true">›</b></span></a>
-</nav>
-<div class="offer-band">
-<div class="print-offer">
-<section class="offerings locked-offer-box" id="offerings" aria-labelledby="offering-title">
-<h2 id="offering-title" class="sr-only">I deliver A–Z:</h2>
-<img class="locked-offer-art" src="assets/site/handy-locked-offer-box.webp" width="689" height="286" alt="">
-<div class="locked-offer-links"><ul><li><a href="service-comics/advertising.html"><span class="sr-only">Persuasive Copy &amp; Campaigns</span></a></li><li><a href="fundraising/#samples"><span class="sr-only">Fundraising Communications</span></a></li><li><a href="biography.html"><span class="sr-only">Biographies, Memoirs &amp; Legacy</span></a></li><li><a href="project_pages/comics-graphic-novels.html"><span class="sr-only">Comics &amp; Illustrated Stories</span></a></li><li><a href="project_pages/creative-director.html#design"><span class="sr-only">Graphic Design &amp; Visuals</span></a></li><li><a href="project_pages/creative-director.html#video"><span class="sr-only">Video Production &amp; Editing</span></a></li></ul><ul><li><a href="project_pages/creative-director.html#animation"><span class="sr-only">AI Animation &amp; Spokespersons</span></a></li><li><a href="project_pages/creative-director.html#web"><span class="sr-only">Websites &amp; Landing Pages</span></a></li><li><a href="project_pages/creative-director.html#editorial"><span class="sr-only">Articles, Blogs &amp; Newsletters</span></a></li><li><a href="project_pages/creative-director.html#speeches"><span class="sr-only">Speeches &amp; Presentations</span></a></li><li><a href="project_pages/creative-director.html#multimedia"><span class="sr-only">Multimedia Content Packages</span></a></li><li><a href="project_pages/creative-director.html#delivery"><span class="sr-only">Full End-to-End Production</span></a></li></ul></div>
-</section>
-<div class="locked-brush"><img src="assets/site/handy-locked-brush-strip.webp" width="692" height="114" alt="From Imagination to Execution."></div>
-</div>
-<figure class="share-qr"><a href="https://nabeles666-ui.github.io/andrew-abeles-portfolio/"><img src="assets/site/handy-andy-qr.svg" alt="" width="156" height="156"/><span>Scan to open Handy Andy</span></a></figure>
-</div>
-<nav class="locked-extras" aria-label="Additional offerings"><a href="project_pages/creative-director.html#audio">Narration &amp; Audio</a><a href="fundraising/#packages">Fundraising Packages</a></nav><nav class="galleries" aria-label="Life-story galleries">
-<div><strong>Nursing-home life stories</strong> <a aria-label="Nursing-home life stories in English" href="https://andrew-abeles-biography.nabeles666.chatgpt.site/en">English</a> <a aria-label="סיפורי חיים לבתי אבות בעברית" href="https://andrew-abeles-biography.nabeles666.chatgpt.site/he" lang="he" dir="rtl">עברית</a></div>
-<div><strong>Institutional life stories</strong> <a aria-label="Institutional life stories in English" href="https://andrew-abeles-biography.nabeles666.chatgpt.site/en/i">English</a> <a aria-label="סיפורי חיים למוסדות בעברית" href="https://andrew-abeles-biography.nabeles666.chatgpt.site/he/i" lang="he" dir="rtl">עברית</a></div>
-</nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Handy Andy home">Handy <span>Andy</span></a>
+    <nav aria-label="Main navigation"><a href="handy-andy/work.html">Work</a><a href="handy-andy/services.html">Services</a><a href="handy-andy/testimonials.html">Testimonials</a><a href="handy-andy/contact.html" class="contact-link">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap home-grid">
+    <div class="intro">
+      <p class="eyebrow">Andrew Abeles</p>
+      <h1>Copywriting, video &amp; storytelling</h1>
+      <p class="lede">I write advertising and donor appeals, narrate and edit video, and turn family histories into illustrated stories.</p>
+    </div>
+    <div class="route-grid" aria-label="Portfolio starting points">
+      <a class="route" href="handy-andy/work.html"><strong>See my work</strong><span>Read copy and watch a film.</span></a>
+      <a class="route" href="handy-andy/services.html"><strong>Explore services</strong><span>See what I can create for you.</span></a>
+      <a class="route" href="handy-andy/testimonials.html"><strong>Testimonials</strong><span>Read a memoir case study and ask about references.</span></a>
+    </div>
+    <article class="feature">
+      <a class="feature-media" href="handy-andy/video.html" aria-label="Watch The Seven Universal Laws">
+        <img src="handy-andy/assets/film.webp" width="480" height="270" alt="Still from The Seven Universal Laws">
+        <span class="play-mark" aria-hidden="true">▶</span>
+      </a>
+      <div class="feature-copy">
+        <p class="meta">Documentary · Narration</p>
+        <h2><a href="handy-andy/video.html">The Seven Universal Laws</a></h2>
+      </div>
+    </article>
+  </div>
+  <section class="band" aria-labelledby="selected">
+    <div class="wrap">
+      <div class="section-head"><h2 id="selected">Selected work</h2></div>
+      <div class="work-grid"><article class="work-card">
+  <p class="meta">Advertising &amp; Copy</p>
+  <h3>A home worth writing about</h3>
+  <p>Read a sample website headline, offer and call to action for a family-history service.</p>
+  <a class="action" href="handy-andy/advertising-copy.html">Read the advertising copy</a>
+</article><article class="work-card">
+  <p class="meta">Fundraising</p>
+  <h3>A Father’s Prayer</h3>
+  <p>An illustrated donor appeal for Eizer L’Shabbos in Tzfat.</p>
+  <a class="action" href="handy-andy/fundraising.html">Read the donor appeal</a>
+</article><article class="work-card">
+  <p class="meta">Biography &amp; Legacy</p>
+  <h3>The Klein Family</h3>
+  <p>A four-page illustrated example of a family history.</p>
+  <a class="action" href="handy-andy/biography.html">Read the family story</a>
+</article></div>
+    </div>
+  </section>
 </main>
-<nav class="more" aria-label="More portfolio links"><a href="projects.html">Selected Projects</a><a href="testimonials.html">Testimonials</a><a href="humor-satire.html">Humor &amp; Satire</a><a id="comments" href="https://andrew-abeles-guest-comments.nabeles666.chatgpt.site/">Comments</a></nav>
-<footer class="foot" id="contact" aria-label="Contact Andrew Abeles"><a href="tel:+972587992341">+972 58 799 2341</a><a href="mailto:nabeles666@gmail.com">nabeles666@gmail.com</a></footer>
-</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Andrew Abeles · Handy Andy</p>
+    <div class="contact-actions">
+      <a href="mailto:nabeles666@gmail.com">Email Andrew</a>
+      <a href="tel:+972587992341">+972 58 799 2341</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
