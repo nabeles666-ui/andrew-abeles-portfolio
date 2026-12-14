@@ -1,0 +1,21 @@
+*{box-sizing:border-box}:root{color:#112542;background:#09182a;font:1rem/1.65 system-ui,-apple-system,sans-serif}body{margin:0}.sheet{max-width:1050px;margin:auto;background:#f8f4e8}.top,footer{display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;background:#101f39;color:#fff;padding:.8rem clamp(1rem,4vw,2.6rem)}.top a,footer a{color:#ffdf87}.skip{position:absolute;left:-10000px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#131d37;padding:.6rem;z-index:5}a{color:#164d71;text-underline-offset:.19em}a:focus-visible{outline:3px solid #b36b00;outline-offset:3px}main>section{padding:clamp(1.35rem,4vw,2.6rem);border-bottom:1px solid #d8d8c8}.lead{background:#e9edf0}.tag{text-transform:uppercase;font-size:.875rem;font-weight:800;letter-spacing:.09em;color:#7e5411;margin-bottom:.55rem}h1,h2,h3{font-family:Georgia,serif;line-height:1.1;margin:0 0 .75rem}h1{font-size:clamp(2.45rem,6vw,4.1rem);max-width:18ch}h2{font-size:clamp(1.65rem,3.8vw,2.5rem)}h3{font-size:clamp(1.16rem,2.5vw,1.5rem)}p{margin:.6rem 0 1.05rem;max-width:65ch}.lead nav{display:flex;gap:.45rem;flex-wrap:wrap}.lead nav a{padding:.45rem .72rem;background:#101f39;color:#fff;border-radius:.22rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.lead nav a:hover{text-decoration:underline}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:clamp(.8rem,2.5vw,1.5rem)}.cards article{background:#fff;padding:1rem 1.2rem;border:1px solid #c5cbd1;border-radius:.35rem}.note,figcaption{color:#384659}figure{margin:0}img,video{display:block;width:100%;height:auto;border-radius:.25rem}video{aspect-ratio:16/9;background:#101f39}figcaption{font-size:.94rem;margin-top:.55rem}.comic img{object-fit:contain;border:1px solid #c5cbd1}.contact a,.cards a{font-weight:750}@media(max-width:580px){.grid{grid-template-columns:1fr}.top{gap:.35rem}.top span{font-size:.95rem}}
+
+/* Keep this continuous reader in one column on desktop and mobile. */
+.reading{width:100%;max-width:45rem;margin-inline:auto}
+.coaching-poster{margin-top:1.35rem;max-width:35rem}
+.story{padding-block:1.4rem;border-top:1px solid #d8d8c8}
+.story:first-of-type{margin-top:1.3rem}
+.story:last-child{padding-bottom:0}
+.testimonial{margin:1rem 0 1.35rem;padding:.8rem 1rem;border-left:3px solid #a77b38;background:#f3ead6}
+.testimonial blockquote{margin:0;font:1.15rem/1.5 Georgia,serif}
+.media-caption{font-size:.94rem;color:#384659;margin-top:.55rem}
+.vertical-film{max-width:24rem;aspect-ratio:9/16}
+.next-film{margin-top:1.3rem}
+.comic-pages{display:grid;gap:1.7rem}
+.comic-figure img{border:1px solid #c5cbd1;object-fit:contain}
+.coaching-poster img,.comic-figure img{height:auto}
+main>section{scroll-margin-top:1rem}
+
+.coaching-intro{padding:clamp(1.3rem,5vw,2.7rem);max-width:46rem;margin:auto;border-radius:.4rem;background:#101f39;color:#fff}
+.coaching-intro h2{color:#ffdf87}
+.coaching-intro p:last-child{margin-bottom:0}
