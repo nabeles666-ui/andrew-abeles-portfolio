@@ -1,0 +1,11 @@
+/* Scoped to the fundraising video collection; no changes to existing layout. */
+.fv-section{max-width:1200px;margin:2rem auto;padding:clamp(1rem,3vw,2rem);box-sizing:border-box;text-align:left;color:#263746;background:#fff;border:1px solid #d8dfe5;border-radius:.6rem;scroll-margin-top:1rem}
+.fv-section h2{margin:0 0 .5rem;font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15}
+.fv-section>p{margin:.65rem 0 1rem}.fv-disclosure{font-size:.9rem;color:#53616e;max-width:80ch}
+.fv-group{font-size:1.35rem;margin:1.8rem 0 .8rem}
+.fv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.fv-card{min-width:0;padding:1rem;border:1px solid #d8dfe5;border-radius:.6rem;background:#f8fafb;scroll-margin-top:1rem}
+.fv-card h3{font-size:1.15rem;line-height:1.35;margin:.35rem 0 .7rem}.fv-meta{font-size:.85rem;color:#53616e;letter-spacing:.025em}
+.fv-card video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:.3rem}
+.fv-card p{margin:.7rem 0 0;font-size:.93rem}.fv-card a,.fv-contact a{color:#18547b;text-decoration:underline}.fv-contact{padding-top:1rem}
+@media(max-width:640px){.fv-grid{grid-template-columns:1fr}.fv-section{margin:1rem auto}.fv-card{padding:.8rem}}
